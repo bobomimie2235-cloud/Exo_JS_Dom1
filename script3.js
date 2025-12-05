@@ -1,8 +1,11 @@
 const button = document.querySelector("#deleteBtn");
 const liste = document.querySelector("#articles");
 
-button.addEventListener(`click`, () => 
-liste.removeChild(liste.lastElementChild));
+button.addEventListener(`click`, () => {
+    if (liste.lastElementChild) {
+        liste.removeChild(liste.lastElementChild)
+    }
+});
 
 
 

@@ -2,12 +2,10 @@ const input = document.querySelector("#taskInput");
 const addBtn = document.querySelector("#addTaskBtn");
 const list = document.querySelector("#taskList");
 
-
-
-addBtn.addEventListener("click", function () {
+addBtn.addEventListener("click", () => {
     const text = input.value.trim();
 
-    if (text === "") return;
+    if (!text) return;
 
     const li = document.createElement("li");
     li.textContent = text;

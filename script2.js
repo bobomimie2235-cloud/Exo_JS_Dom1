@@ -12,7 +12,7 @@ const taches = [
     "Créer des projets simples"
 ];
 
-taches.forEach((texte) => {
+taches.forEach(texte => {
     const li = document.createElement("li");
     li.textContent = texte;
     ul.appendChild(li);
